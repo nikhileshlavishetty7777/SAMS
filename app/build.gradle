@@ -1,0 +1,109 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+    id 'com.google.firebase.crashlytics'
+}
+
+android {
+    namespace 'com.sams.attendance'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.sams.attendance"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+        multiDexEnabled true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    // AndroidX Core
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'androidx.multidex:multidex:2.0.1'
+    implementation 'androidx.viewpager2:viewpager2:1.0.0'
+
+    // Firebase BOM - manages all Firebase versions
+    implementation platform('com.google.firebase:firebase-bom:32.7.0')
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'com.google.firebase:firebase-firestore'
+    implementation 'com.google.firebase:firebase-storage'
+    implementation 'com.google.firebase:firebase-messaging'
+    implementation 'com.google.firebase:firebase-analytics'
+    implementation 'com.google.firebase:firebase-crashlytics'
+
+    // Google Play Services (Geo-location)
+    implementation 'com.google.android.gms:play-services-location:21.1.0'
+    implementation 'com.google.android.gms:play-services-maps:18.2.0'
+
+    // ML Kit Face Detection
+    implementation 'com.google.mlkit:face-detection:16.1.5'
+
+    // CameraX for face recognition
+    implementation 'androidx.camera:camera-core:1.3.1'
+    implementation 'androidx.camera:camera-camera2:1.3.1'
+    implementation 'androidx.camera:camera-lifecycle:1.3.1'
+    implementation 'androidx.camera:camera-view:1.3.1'
+
+    implementation 'com.github.prolificinteractive:material-calendarview:2.0.1'
+    implementation 'com.jakewharton.threetenabp:threetenabp:1.4.6'
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+    implementation 'com.google.zxing:core:3.5.2'
+    tasks.withType(JavaCompile).configureEach {
+        options.compilerArgs += ["-Xlint:unchecked"]
+    }
+    // MPAndroidChart
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+
+    // Lottie Animations
+    implementation 'com.airbnb.android:lottie:6.3.0'
+
+    // Glide for image loading
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.16.0'
+
+    // CircleImageView
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+
+    // PDF generation
+    implementation 'com.itextpdf:itext7-core:7.2.5'
+
+    // Apache POI Android Compatible
+    implementation 'org.apache.poi:poi:3.17'
+    implementation('org.apache.poi:poi-ooxml:3.17') {
+        exclude group: 'org.apache.xmlbeans'
+    }
+    // Shimmer loading effect
+    implementation 'com.facebook.shimmer:shimmer:0.5.0'
+
+    // Calendar View
+    implementation 'com.github.prolificinteractive:material-calendarview:2.0.1'
+
+    // Circular Progress Bar
+    implementation 'com.mikhaellopez:circularprogressbar:3.1.0'
+
+    // SpeedDial FAB
+    implementation 'com.leinardi.android:speed-dial:3.3.0'
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="secondary">#06B6D4</color>
+    <color name="accent">#F59E0B</color>
+
+    <!-- Role Colors -->
+    <color name="student_color">#4F46E5</color>
+    <color name="student_color_light">#EEF2FF</color>
+    <color name="teacher_color">#059669</color>
+    <color name="teacher_color_light">#ECFDF5</color>
+    <color name="admin_color">#DC2626</color>
+    <color name="admin_color_light">#FEF2F2</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    <color name="card_unselected">#F8FAFC</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_excellent">#10B981</color>
+    <color name="status_good">#F59E0B</color>
+    <color name="status_average">#F97316</color>
+    <color name="status_poor">#EF4444</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_present">#10B981</color>
+    <color name="chart_absent">#EF4444</color>
+    <color name="chart_late">#F59E0B</color>
+
+    <!-- Attendance Item BG -->
+    <color name="present_bg">#F0FDF4</color>
+    <color name="absent_bg">#FFF5F5</color>
+
+    <!-- Gradient Start/End -->
+    <color name="grad_start">#4F46E5</color>
+    <color name="grad_mid">#7C3AED</color>
+    <color name="grad_end">#0EA5E9</color>
+
+    <!-- Dark Mode -->
+    <color name="dark_background">#0F172A</color>
+    <color name="dark_surface">#1E293B</color>
+    <color name="dark_card">#334155</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "580919640820",
+    "project_id": "sams-9ff54",
+    "storage_bucket": "sams-9ff54.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580919640820:android:72a7b7ee785164b13d94a1",
+        "android_client_info": {
+          "package_name": "com.sams.attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaySQUqzs0CYXaOAcvjbWktjGNI0mBYJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

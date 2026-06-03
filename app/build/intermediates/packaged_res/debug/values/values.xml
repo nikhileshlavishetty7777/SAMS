@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="absent_bg">#FFF5F5</color>
+    <color name="accent">#F59E0B</color>
+    <color name="admin_color">#DC2626</color>
+    <color name="admin_color_light">#FEF2F2</color>
+    <color name="background">#F8FAFC</color>
+    <color name="card_unselected">#F8FAFC</color>
+    <color name="chart_absent">#EF4444</color>
+    <color name="chart_late">#F59E0B</color>
+    <color name="chart_present">#10B981</color>
+    <color name="dark_background">#0F172A</color>
+    <color name="dark_card">#334155</color>
+    <color name="dark_surface">#1E293B</color>
+    <color name="grad_end">#0EA5E9</color>
+    <color name="grad_mid">#7C3AED</color>
+    <color name="grad_start">#4F46E5</color>
+    <color name="present_bg">#F0FDF4</color>
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="secondary">#06B6D4</color>
+    <color name="status_average">#F97316</color>
+    <color name="status_excellent">#10B981</color>
+    <color name="status_good">#F59E0B</color>
+    <color name="status_poor">#EF4444</color>
+    <color name="student_color">#4F46E5</color>
+    <color name="student_color_light">#EEF2FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    <color name="teacher_color">#059669</color>
+    <color name="teacher_color_light">#ECFDF5</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <dimen name="avatar_size_lg">80dp</dimen>
+    <dimen name="avatar_size_md">56dp</dimen>
+    <dimen name="avatar_size_sm">40dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="button_radius">12dp</dimen>
+    <dimen name="card_elevation">6dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_sm">20dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+    <dimen name="input_radius">12dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="text_hero">36sp</dimen>
+    <dimen name="text_lg">16sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_title">28sp</dimen>
+    <dimen name="text_xl">18sp</dimen>
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_xxl">22sp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <string name="absent">Absent</string>
+    <string name="app_full_name">Smart Attendance Management System</string>
+    <string name="app_name">SAMS</string>
+    <string name="com.google.firebase.crashlytics.mapping_file_id" ns1:ignore="UnusedResources,TypographyDashes" translatable="false">00000000000000000000000000000000</string>
+    <string name="email">Email</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="gcm_defaultSenderId" translatable="false">580919640820</string>
+    <string name="geo_verified">✓ Within Campus</string>
+    <string name="google_api_key" translatable="false">AIzaSyBaySQUqzs0CYXaOAcvjbWktjGNI0mBYJE</string>
+    <string name="google_app_id" translatable="false">1:580919640820:android:72a7b7ee785164b13d94a1</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBaySQUqzs0CYXaOAcvjbWktjGNI0mBYJE</string>
+    <string name="google_storage_bucket" translatable="false">sams-9ff54.firebasestorage.app</string>
+    <string name="late">Late</string>
+    <string name="low_attendance_warning">⚠️ Low Attendance! Below 75%</string>
+    <string name="nav_close">Close navigation drawer</string>
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="password">Password</string>
+    <string name="present">Present</string>
+    <string name="project_id" translatable="false">sams-9ff54</string>
+    <string name="qr_expired">QR Code Expired</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_student">Student</string>
+    <string name="role_teacher">Teacher</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="tagline">Attendance. Simplified.</string>
+    <style name="SAMSButton" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="SAMSButton.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="SAMSCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="android:layout_margin">8dp</item>
+    </style>
+    <style name="SAMSTextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/primary</item>
+    </style>
+    <style name="SAMSToolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/text_on_primary</item>
+        <item name="subtitleTextColor">@color/primary_light</item>
+    </style>
+    <style name="Theme.SAMS" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+    <style name="Theme.SAMS.NoActionBar" parent="Theme.SAMS">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.SAMS.Splash" parent="Theme.SAMS">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/grad_start</item>
+    </style>
+</resources>

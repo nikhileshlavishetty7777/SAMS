@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="100dp"
+        android:background="@drawable/gradient_header" android:orientation="horizontal"
+        android:padding="16dp" android:gravity="center_vertical">
+        <ImageButton android:id="@+id/btnBack" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:src="@drawable/ic_back" android:background="?attr/selectableItemBackgroundBorderless" android:layout_marginEnd="12dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="QR Attendance" android:textColor="#FFFFFF" android:textSize="20sp" android:fontFamily="@font/poppins_bold"/>
+    </LinearLayout>
+    <!-- Teacher Layout -->
+    <LinearLayout android:id="@+id/layoutTeacher" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="24dp">
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="18dp" app:cardElevation="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="24dp" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Attendance QR Code" android:textSize="16sp" android:fontFamily="@font/poppins_bold"
+                    android:textColor="@color/text_primary" android:layout_marginBottom="4dp"/>
+                <TextView android:id="@+id/tvSessionId" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/primary" android:textSize="14sp" android:layout_marginBottom="16dp"/>
+                <ImageView android:id="@+id/ivQRCode" android:layout_width="260dp" android:layout_height="260dp"
+                    android:scaleType="fitCenter" android:background="@color/surface"/>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center" android:layout_marginTop="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="⏱ Expires in: " android:textSize="14sp" android:textColor="@color/text_secondary"/>
+                    <TextView android:id="@+id/tvTimer" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="05:00" android:textSize="18sp" android:fontFamily="@font/poppins_bold" android:textColor="@color/primary"/>
+                </LinearLayout>
+                <TextView android:id="@+id/tvScannedCount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0 students scanned" android:textSize="13sp" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:weightSum="2" android:layout_marginTop="16dp">
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnGenerate"
+                style="@style/SAMSButton" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginEnd="8dp" android:text="Generate New"
+                android:backgroundTint="@color/primary"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnRefresh"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Refresh QR" app:cornerRadius="12dp"/>
+        </LinearLayout>
+    </LinearLayout>
+    <!-- Student Layout -->
+    <LinearLayout android:id="@+id/layoutStudent" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:orientation="vertical"
+        android:gravity="center" android:padding="32dp" android:visibility="gone">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="📱" android:textSize="64sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Scan QR Code" android:textSize="22sp" android:fontFamily="@font/poppins_bold"
+            android:textColor="@color/text_primary" android:layout_marginTop="12dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Ask your teacher to show the QR code, then tap below to scan"
+            android:textSize="14sp" android:textColor="@color/text_secondary"
+            android:gravity="center" android:layout_marginTop="8dp" android:layout_marginBottom="32dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnScan"
+            style="@style/SAMSButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Scan QR Code" android:backgroundTint="@color/primary"/>
+        <TextView android:id="@+id/tvClassInfo" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textColor="@color/text_secondary" android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</LinearLayout>

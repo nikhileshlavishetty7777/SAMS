@@ -1,0 +1,334 @@
+[
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_rounded_indicator.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\rounded_indicator.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.sams.attendance.app-merged_res-60:/layout_activity_splash.xml.flat",
+        "source": "com.sams.attendance.app-main-62:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\menu_student_nav_menu.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\menu\\student_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_admin_dashboard.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\font_poppins_bold.ttf.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\font\\poppins_bold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\anim_fade_out.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\anim\\fade_out.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_qr_expired.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_qr_expired.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\font_poppins.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\font\\poppins.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_student_dashboard.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_student_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_attendance_reports.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_attendance_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_item_class_card.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\item_class_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_item_low_attendance.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\item_low_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_report.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_report.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\menu_admin_nav_menu.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\menu\\admin_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_dropdown_item.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\dropdown_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\font_poppins_medium.ttf.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\font\\poppins_medium.ttf"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_save.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_save.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_attendance_history.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_attendance_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\font_poppins_regular.ttf.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\font\\poppins_regular.ttf"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\raw_splash_animation.json.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\raw\\splash_animation.json"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_group.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_group.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_face_oval_outline.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\face_oval_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_forgot_password.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_attendance.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_notifications.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_splash_background.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\splash_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_default_avatar.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_default_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_manage_students.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_manage_students.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_analytics.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_circle_semi_transparent.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\circle_semi_transparent.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\anim_slide_up.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\anim\\slide_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_create_class.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_create_class.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_teacher.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_teacher.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_gradient_header.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\gradient_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_attendance_calendar.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_attendance_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_status_badge_bg.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\status_badge_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_teacher_dashboard.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_teacher_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_gradient_card_blue.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\gradient_card_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\menu_teacher_nav_menu.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\menu\\teacher_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_dashboard.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_circle_avatar_bg.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\circle_avatar_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_qr_attendance.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_qr_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_student_attendance.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_student_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_item_attendance_mark.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\item_attendance_mark.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_gradient_card_purple.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\gradient_card_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_gradient_card_green.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\gradient_card_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_analytics.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_mark_attendance.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_mark_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_item_manage_user.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\item_manage_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_item_attendance_history.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\item_attendance_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_nav_header.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\nav_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_activity_face_attendance.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\activity_face_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\layout_item_subject_attendance.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\layout\\item_subject_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-merged_res-60:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\nages\\.gradle\\daemon\\8.7\\com.sams.attendance.app-main-62:\\drawable\\ic_back.xml"
+    }
+]

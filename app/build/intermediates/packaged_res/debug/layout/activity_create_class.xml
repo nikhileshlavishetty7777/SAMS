@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="140dp"
+            android:background="@drawable/gradient_card_green" android:orientation="horizontal"
+            android:padding="20dp" android:gravity="center_vertical">
+            <ImageButton android:id="@+id/btnBack" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:src="@drawable/ic_back"
+                android:background="?attr/selectableItemBackgroundBorderless" android:layout_marginEnd="12dp"/>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Create Class" android:textColor="#FFFFFF"
+                    android:textSize="24sp" android:fontFamily="@font/poppins_bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Add a new class to your schedule" android:textColor="#CCFFFFFF"
+                    android:textSize="13sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_margin="16dp" app:cardCornerRadius="18dp" app:cardElevation="6dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/SAMSTextInput" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:hint="Class Name *"
+                    android:layout_marginBottom="12dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etClassName" android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/SAMSTextInput" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:hint="Subject *"
+                    android:layout_marginBottom="12dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etSubject" android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Semester" android:layout_marginBottom="12dp">
+                    <AutoCompleteTextView android:id="@+id/ddSemester"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="none"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Department" android:layout_marginBottom="12dp">
+                    <AutoCompleteTextView android:id="@+id/ddDepartment"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="none"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/SAMSTextInput" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:hint="Room / Location"
+                    android:layout_marginBottom="12dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etRoom" android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/SAMSTextInput" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:hint="Schedule (e.g. Mon, Wed 10:00 AM)"
+                    android:layout_marginBottom="20dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etSchedule" android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCreate" style="@style/SAMSButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Create Class" android:backgroundTint="@color/teacher_color"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <FrameLayout android:id="@+id/progressOverlay" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:background="#80000000"
+            android:visibility="gone" android:clickable="true">
+            <ProgressBar android:layout_width="48dp" android:layout_height="48dp"
+                android:layout_gravity="center" android:indeterminateTint="@color/teacher_color"/>
+        </FrameLayout>
+    </LinearLayout>
+</ScrollView>

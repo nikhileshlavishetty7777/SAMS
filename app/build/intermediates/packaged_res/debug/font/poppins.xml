@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FONT SETUP INSTRUCTIONS:
+  1. Download "Poppins" font from Google Fonts: https://fonts.google.com/specimen/Poppins
+  2. Place these files in app/src/main/res/font/:
+       - poppins_regular.ttf    → referenced as @font/poppins
+       - poppins_bold.ttf       → referenced as @font/poppins_bold
+       - poppins_medium.ttf     → referenced as @font/poppins_medium
+  3. OR use the font downloader in Android Studio:
+       res/font → Right-click → "Download fonts" → Search "Poppins"
+
+  QUICK FIX: If you don't want to download fonts, replace all
+  android:fontFamily="@font/poppins_bold" with android:fontFamily="sans-serif-medium"
+  and android:fontFamily="@font/poppins" with android:fontFamily="sans-serif"
+  in all layout XML files.
+-->
+<font-family xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <font
+        android:fontStyle="normal"
+        android:fontWeight="400"
+        android:font="@font/poppins_regular"
+        app:fontStyle="normal"
+        app:fontWeight="400"
+        app:font="@font/poppins_regular"/>
+
+    <font
+        android:fontStyle="normal"
+        android:fontWeight="500"
+        android:font="@font/poppins_medium"
+        app:fontStyle="normal"
+        app:fontWeight="500"
+        app:font="@font/poppins_medium"/>
+
+    <font
+        android:fontStyle="normal"
+        android:fontWeight="700"
+        android:font="@font/poppins_bold"
+        app:fontStyle="normal"
+        app:fontWeight="700"
+        app:font="@font/poppins_bold"/>
+
+</font-family>
